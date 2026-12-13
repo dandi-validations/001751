@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 301
+By severity:
+  INFO: 301
+By validator:
+  dandi: 301
+By standard:
+  DANDI-LAYOUT: 301
